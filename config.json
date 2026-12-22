@@ -1,0 +1,10 @@
+{
+  "BACKEND_URL": "http://192.168.2.1:80",
+  "db_type": "sqlite",
+  "dbFile": "./database.db",
+  "db_url": "",
+  "dataDir": "./data",
+  "https_f": false,
+  "cert": "",
+  "key": ""
+}
